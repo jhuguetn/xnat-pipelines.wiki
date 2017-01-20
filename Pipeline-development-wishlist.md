@@ -1,0 +1,11 @@
+# Pipeline development wishlist
+
+Find here posted processing ideas and requests for newly developed pipelines. 
+
+Pipeline name | Description | Responsible/Requester | Date added | Priority | Difficulty 
+------------ | -------------|------------ | -------------| ------------ | ------------ |
+DTI preprocessing | NSG DTIPreprocessing app. See [here](https://neuro.ebioscience.amc.nl/portal/web/nsg/dtipreprocessing) | Matthan Caan |  15/12/2016 | LOW | MEDIUM
+fMRI preprocessing | Basic processing steps (coregistration, normalization, unwarping, noise component extraction, segmentation, skullstripping,...) for fMRI analysis preparation. See [here](http://fmriprep.readthedocs.io) | Jordi Huguet | 19/01/2017 | LOW | MEDIUM
+MRS format conversion (SPAR/SDAT) | Converting Magnetic Resonance Spectroscopic data files (MRS) in DICOM to Philips .spar/.sdat format more suited for analysis tools (i.e. jMRUI,TARQUIN). See [here](https://www.3tmri.nl/wiki/index.php/Analysis_pipelines_(SOPs)#Dicom2SPARSDAT) | Pieter Buur | 12/01/2017 | LOW | LOW
+
+
