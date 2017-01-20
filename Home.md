@@ -1,6 +1,6 @@
 # AMC/SpinozaCentre XNAT pipelines wiki
 
-This wiki contains documentation about this pipelines repository, a [pipeline development wishlist](https://github.com/jhuguetn/xnat-pipelines/wiki/Pipeline-development-wishlist) and other related stuff.
+This wiki contains documentation about this pipelines repository, a [pipeline development wishlist](https://github.com/jhuguetn/xnat-pipelines/wiki/Wishlist) and other related stuff.
 
 THe AMC/SpinozaCentre XNAT pipelines catalog describes a set of computing tools (i.e. scripts, applications, modules, packages) and parameters for automatically processing image data hosted in XNAT. 
 
