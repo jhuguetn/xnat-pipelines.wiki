@@ -4,10 +4,11 @@ Find here posted processing ideas and requests for newly developed pipelines.
 
 Pipeline name | Description | Requester | Date added | Priority | Status| 
 ------------ | -------------|------------ | -------------| ------------ | ------------ |
-[DTI preprocessing](https://github.com/jhuguetn/xnat-pipelines/tree/master/dti_preprocessing) | NSG DTIPreprocessing app. See [here](https://neuro.ebioscience.amc.nl/portal/web/nsg/dtipreprocessing) | M. Caan |  15/12/2016 | HIGH | BETA VERSION 
-fMRI preprocessing | Basic processing steps (coregistration, normalization, unwarping, noise component extraction, segmentation, skullstripping,...) for fMRI analysis preparation. See [here](http://fmriprep.readthedocs.io) | J. Huguet | 19/01/2017 | MEDIUM | Requirements gathering
-MRS format conversion (SPAR/SDAT) | Converting Magnetic Resonance Spectroscopic data files (MRS) in DICOM to Philips .spar/.sdat format more suited for analysis tools (i.e. jMRUI,TARQUIN). See [here](https://www.3tmri.nl/wiki/index.php/Analysis_pipelines_(SOPs)#Dicom2SPARSDAT) | P. Buur | 12/01/2017 | LOW | Planned
-Deidentification of Structural Brain MRI | Automated scan defacer (graphical anonymizer). See [here](https://surfer.nmr.mgh.harvard.edu/fswiki/AutomatedDefacingTools) | J. Huguet |  15/11/2016 | NONE | Planned
+[DTI preprocessing](https://github.com/jhuguetn/xnat-pipelines/tree/master/dti_preprocessing) | NSG DTIPreprocessing app. See [here](https://neuro.ebioscience.amc.nl/portal/web/nsg/dtipreprocessing) | M.Caan |  15/12/2016 | HIGH | BETA version 
+fMRI preprocessing | Basic processing steps (coregistration, normalization, unwarping, noise component extraction, segmentation, skullstripping,...) for fMRI analysis preparation. See [here](http://fmriprep.readthedocs.io) | J.Huguet | 19/01/2017 | MEDIUM | Requirements gathering
+MRS format conversion (SPAR/SDAT) | Converting Magnetic Resonance Spectroscopic data files (MRS) in DICOM to Philips .spar/.sdat format more suited for analysis tools (i.e. jMRUI,TARQUIN). See [here](https://www.3tmri.nl/wiki/index.php/Analysis_pipelines_(SOPs)#Dicom2SPARSDAT) | P.Buur | 12/01/2017 | LOW | Planned
+Deidentification of Structural Brain MRI | Automated scan defacer (graphical anonymizer). See [here](https://surfer.nmr.mgh.harvard.edu/fswiki/AutomatedDefacingTools) | J.Huguet |  15/11/2016 | NONE | Frozen
+MRI bias field correction | pipeline based on Freesurfer's _mri_nu_correct.mni_ (that wraps _nu_correct_, a tool from Non-parametric Non-uniformity Normalization suite (N3), Montreal Neurological Institute). See [here](http://ftp.nmr.mgh.harvard.edu/pub/docs/wiki/mri_nu_correct.mni.help.xml.html) | M.Caan |  24/03/2017 | MEDIUM | Planned
 
 
 
