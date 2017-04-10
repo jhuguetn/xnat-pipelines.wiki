@@ -9,6 +9,7 @@ fMRI preprocessing | Basic processing steps (coregistration, normalization, unwa
 MRS format conversion (SPAR/SDAT) | Converting Magnetic Resonance Spectroscopic data files (MRS) in DICOM to Philips .spar/.sdat format more suited for analysis tools (i.e. jMRUI,TARQUIN). See [here](https://www.3tmri.nl/wiki/index.php/Analysis_pipelines_(SOPs)#Dicom2SPARSDAT) | P.Buur | 12/01/2017 | LOW | Planned
 Deidentification of Structural Brain MRI | Automated scan defacer (graphical anonymizer). See [here](https://surfer.nmr.mgh.harvard.edu/fswiki/AutomatedDefacingTools) | J.Huguet |  15/11/2016 | NONE | Frozen
 MRI bias field correction | pipeline based on Freesurfer's _mri_nu_correct.mni_ (that wraps _nu_correct_, a tool from Non-parametric Non-uniformity Normalization suite (N3), Montreal Neurological Institute). See [here](http://ftp.nmr.mgh.harvard.edu/pub/docs/wiki/mri_nu_correct.mni.help.xml.html) | M.Caan |  24/03/2017 | MEDIUM | Planned
+qMRI/multi-parametric mapping (T1/T2) | [wiki entry](https://odo-02-b.amc.nl/wiki/index.php/Analysis_pipelines_(SOPs)#Brain_T1.2FT2.2A.2FQSM-mapping_.28a.k.a._qMRI.29) | M.Caan |  10/10/2017 | MEDIUM | Planned
 
 
 
