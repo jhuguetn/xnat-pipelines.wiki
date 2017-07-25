@@ -11,6 +11,6 @@ MRS format conversion (SPAR/SDAT) | Converting Magnetic Resonance Spectroscopic 
 [MRI bias field correction](https://github.com/jhuguetn/xnat-pipelines/tree/master/bias_correction) | pipeline based on Freesurfer's _mri_nu_correct.mni_ (that wraps _nu_correct_, a tool from Non-parametric Non-uniformity Normalization suite (N3), Montreal Neurological Institute). See [here](http://ftp.nmr.mgh.harvard.edu/pub/docs/wiki/mri_nu_correct.mni.help.xml.html) | M.Caan |  24/03/2017 | MEDIUM | In production!
 [qMRI/multi-parametric mapping (T1/T2)](https://github.com/jhuguetn/xnat-pipelines/tree/master/qMRI) | [wiki entry](https://odo-02-b.amc.nl/wiki/index.php/Analysis_pipelines_(SOPs)#Brain_T1.2FT2.2A.2FQSM-mapping_.28a.k.a._qMRI.29) | M.Caan/FAB4V |  10/10/2017 | MEDIUM | In development...
 optiBET | [optimized brain extraction protocoI](https://montilab.psych.ucla.edu/fmri-wiki/optibet) | D.Stoffers |  07/07/2017 | MEDIUM | Planned
-
+pydeface | [defacing tool for nifti images](https://pypi.python.org/pypi/pydeface) | J.Huguet |  25/07/2017 | LOW | Planned
 
 
